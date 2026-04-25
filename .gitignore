@@ -1,0 +1,5 @@
+target/
+node_modules/
+shopsphere-ui/node_modules/
+*.log
+.env
