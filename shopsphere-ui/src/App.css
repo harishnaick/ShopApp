@@ -1,0 +1,195 @@
+.appShell {
+  min-height: 100vh;
+  background: #f7f7fb;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 18px 16px 40px;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  background: #ffffff;
+  border-bottom: 1px solid #e8e8ee;
+  z-index: 10;
+}
+
+.navbarInner {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.brand {
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+}
+
+.navLinks {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.navLinks a {
+  text-decoration: none;
+  color: #333;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.navLinks a.active {
+  background: #f0f0ff;
+  color: #2f2fe3;
+}
+
+.welcomeText {
+  color: #333;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #f7f7fb;
+  border: 1px solid #ececf4;
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid #2f2fe3;
+  background: #2f2fe3;
+  color: #fff;
+  border-radius: 10px;
+  padding: 9px 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.btnSecondary {
+  background: #ffffff;
+  color: #2f2fe3;
+}
+
+.btnDanger {
+  border-color: #c0392b;
+  background: #c0392b;
+}
+
+.pageHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 8px 0 14px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ececf4;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+.cardTitle {
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.price {
+  font-weight: 800;
+  margin: 6px 0;
+}
+
+.cardActions {
+  margin-top: 12px;
+}
+
+.muted {
+  color: #666;
+  font-size: 14px;
+}
+
+.alert {
+  background: #fff;
+  border: 1px solid #ececf4;
+  border-left: 4px solid #2f2fe3;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin: 10px 0 14px;
+}
+
+.authCard {
+  max-width: 440px;
+  background: #fff;
+  border: 1px solid #ececf4;
+  border-radius: 14px;
+  padding: 18px;
+}
+
+.form {
+  display: grid;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.input {
+  border: 1px solid #dedee8;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.list {
+  display: grid;
+  gap: 10px;
+}
+
+.listRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #fff;
+  border: 1px solid #ececf4;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.grow {
+  flex: 1;
+}
+
+.totalRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  background: #fff;
+  border: 1px dashed #d8d8e6;
+  border-radius: 14px;
+}
