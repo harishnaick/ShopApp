@@ -46,3 +46,68 @@ It allows users to browse products, manage carts, place orders, and simulate pay
 ---
 
 ## 📁 Project Structure
+ShopApp/
+├── shopsphere-ui/ # React frontend
+├── src/ # Spring Boot backend
+├── pom.xml
+└── README.md
+
+---
+
+## ⚙️ Setup Instructions
+
+### 🔹 Backend (Spring Boot)
+
+1. Configure MySQL in `application.properties`:
+spring.datasource.url=jdbc:mysql://localhost:3306/shopsphere_db
+spring.datasource.username=root
+spring.datasource.password=YOUR_PASSWORD
+
+2. Run the application:
+mvn spring-boot:run
+
+---
+
+### 🔹 Frontend (React)
+cd shopsphere-ui
+npm install
+npm start
+
+Frontend runs on:
+http://localhost:3000
+
+
+Backend runs on:
+http://localhost:8082
+
+---
+
+## 🔗 API Endpoints (Sample)
+
+- GET /products
+- POST /register
+- POST /login
+- POST /cart/items
+- POST /orders
+- POST /payments/simulate
+
+---
+
+## 📸 Screenshots
+_Add screenshots here (Home, Login, Cart, Orders)_
+
+---
+
+## 🎯 Future Improvements
+- JWT Authentication
+- Payment Gateway Integration
+- Responsive UI enhancements
+- Deployment (AWS / Render)
+
+---
+
+## 👨‍💻 Author
+**Harish Naick**  
+GitHub: https://github.com/harishnaick
+
+---
