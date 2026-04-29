@@ -1,85 +1,113 @@
-# ShopSphere (Spring Boot + MySQL)
+# 🛒 ShopApp - Full Stack E-Commerce Application
 
-Beginner-friendly full-stack (backend-focused) e-commerce project using **Spring Boot**, **Spring Data JPA/Hibernate**, and **MySQL**, with simple REST APIs.
+## 📌 Overview
+ShopApp is a full-stack e-commerce web application built using **Spring Boot**, **MySQL**, and **React**.  
+It allows users to browse products, manage carts, place orders, and simulate payments.
 
-## Prerequisites
+---
 
-- Java 17+
-- Maven 3.9+
-- MySQL 8+
+## 🚀 Features
 
-## Configure MySQL
+### 👤 User Module
+- User Registration & Login
+- Session-based authentication
+- Logout functionality
 
-Create a database:
+### 🛍️ Product Module
+- View all products
+- Admin can add, update, delete products
 
-```sql
-CREATE DATABASE shopsphere_db;
-```
+### 🛒 Cart Module
+- Add items to cart
+- Remove items from cart
+- View cart
 
-Then update `src/main/resources/application.properties` if your username/password differ.
+### 📦 Order Module
+- Place order
+- View orders
 
-## Run
+### 💳 Payment Module
+- Simulated payment system
 
-```bash
+---
+
+## 🏗️ Tech Stack
+
+### Backend
+- Java (Spring Boot)
+- Spring Data JPA / Hibernate
+- MySQL
+
+### Frontend
+- React
+- Axios
+- React Router
+
+---
+
+## 📁 Project Structure
+ShopApp/
+├── shopsphere-ui/ # React frontend
+├── src/ # Spring Boot backend
+├── pom.xml
+└── README.md
+
+---
+
+## ⚙️ Setup Instructions
+
+### 🔹 Backend (Spring Boot)
+
+1. Configure MySQL in `application.properties`:
+spring.datasource.url=jdbc:mysql://localhost:3306/shopsphere_db
+spring.datasource.username=root
+spring.datasource.password=YOUR_PASSWORD
+
+2. Run the application:
 mvn spring-boot:run
-```
 
-App starts at `http://localhost:8080`.
+---
 
-## Quick API Test Flow (Beginner)
+### 🔹 Frontend (React)
+cd shopsphere-ui
+npm install
+npm start
 
-Demo users (seeded on startup):
+Frontend runs on:
+http://localhost:3000
 
-- Admin: `admin@shopsphere.com` / `password123`
-- User: `alice@shopsphere.com` / `password123`
 
-1. Register
-   - `POST /register`
-2. Login (creates a server session)
-   - `POST /login`
-3. Browse products (public)
-   - `GET /products`
-4. Add to cart (logged in)
-   - `POST /cart/items`
-5. Place order (logged in)
-   - `POST /orders`
-6. Simulate payment (logged in)
-   - `POST /payments/simulate?orderId=1`
+Backend runs on:
+http://localhost:8082
 
-Seed data is loaded from `src/main/resources/data.sql`.
+---
 
-## REST Endpoints (Summary)
+## 🔗 API Endpoints (Sample)
 
-### Auth / User
+- GET /products
+- POST /register
+- POST /login
+- POST /cart/items
+- POST /orders
+- POST /payments/simulate
 
-- `POST /register`
-- `POST /login`
-- `POST /logout`
+---
 
-### Products
+## 📸 Screenshots
+_Add screenshots here (Home, Login, Cart, Orders)_
 
-- `GET /products`
-- `POST /products` (ADMIN)
-- `PUT /products/{id}` (ADMIN)
-- `DELETE /products/{id}` (ADMIN)
+---
 
-### Cart (logged in)
+## 🎯 Future Improvements
+- JWT Authentication
+- Payment Gateway Integration
+- Responsive UI enhancements
+- Deployment (AWS / Render)
 
-- `POST /cart/items`
-- `GET /cart`
-- `DELETE /cart/items/{productId}`
+---
 
-### Orders (logged in)
+## 👨‍💻 Author
+**Harish Naick**  
+GitHub: https://github.com/harishnaick
 
-- `POST /orders`
-- `GET /orders`
-
-### Payment (logged in)
-
-- `POST /payments/simulate?orderId={id}`
-
-### Admin
-
-- `GET /admin/users` (ADMIN)
-- `GET /admin/orders` (ADMIN)
-
+---
